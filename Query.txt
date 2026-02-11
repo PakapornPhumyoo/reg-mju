@@ -1,0 +1,12 @@
+db.users.createIndex({ userId: 1 })
+db.users.createIndex({ "enrollments.year": 1, "enrollments.term": 1 })
+db.courses.createIndex({ courseId: 1 })
+
+db.users.find(
+  { userId: "6601xxxx", "enrollments.year": 2567, "enrollments.term": "1" },
+  { enrollments: 1, _id: 0 }
+)
+db.users.find( 
+  { role: "teacher", "teaching.courseId": "10301221" },
+  { name: 1 }
+)

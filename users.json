@@ -1,0 +1,169 @@
+[
+  {
+    "_id": "66010001",
+    "userId": "66010001",
+    "role": "student",
+    "name": "สมชาย ใจดี",
+    "faculty": "วิทยาศาสตร์",
+    "major": "วิทยาการคอมพิวเตอร์",
+    "gpax": 3.25,
+    "enrollments": [
+      {
+        "year": 2568,
+        "term": "2",
+        "courses": [
+          {
+            "courseId": "10301224",
+            "courseName": "ฐานข้อมูลแบบไม่เชิงโครงสร้าง",
+            "credit": 3,
+            "grade": "A",
+            "gradePoint": 4.0,
+            "status": "ปกติ"
+          },
+          {
+            "courseId": "10301232",
+            "courseName": "การพัฒนาระบบฝั่งเซิร์ฟเวอร์",
+            "credit": 3,
+            "grade": "B+",
+            "gradePoint": 3.5,
+            "status": "ปกติ"
+          }
+        ]
+      }
+    ],
+    "timetable": {
+      "year": 2568,
+      "term": "2",
+      "classes": [
+        {
+          "courseId": "10301224",
+          "courseName": "ฐานข้อมูลแบบไม่เชิงโครงสร้าง",
+          "day": "Mon",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "room": "คอม3-4",
+          "building": "105"
+        },
+        {
+          "courseId": "10301232",
+          "courseName": "การพัฒนาระบบฝั่งเซิร์ฟเวอร์",
+          "day": "Fri",
+          "startTime": "10:00",
+          "endTime": "12:00",
+          "room": "3203",
+          "building": "141"
+        }
+      ]
+    }
+  },
+
+  {
+    "_id": "66010002",
+    "userId": "66010002",
+    "role": "student",
+    "name": "สมหญิง รักเรียน",
+    "faculty": "วิทยาศาสตร์",
+    "major": "เทคโนโลยีสารสนเทศ",
+    "gpax": 3.80,
+    "enrollments": [],
+    "timetable": null
+  },
+
+  {
+    "_id": "66010003",
+    "userId": "66010003",
+    "role": "student",
+    "name": "อนันต์ ขยันมาก",
+    "faculty": "วิศวกรรมศาสตร์",
+    "major": "วิศวกรรมคอมพิวเตอร์",
+    "gpax": 2.95,
+    "enrollments": [],
+    "timetable": null
+  },
+
+  {
+    "_id": "T20118",
+    "userId": "T20118",
+    "role": "teacher",
+    "name": "อาจารย์อรรถวิท วิชานนท์",
+    "faculty": "วิทยาศาสตร์",
+    "department": "วิทยาการคอมพิวเตอร์",
+    "teaching": [
+      {
+        "year": 2568,
+        "term": "2",
+        "courseId": "10301224",
+        "courseName": "ฐานข้อมูลแบบไม่เชิงโครงสร้าง",
+        "credit": 3,
+        "group": "1"
+      },
+      {
+        "year": 2568,
+        "term": "2",
+        "courseId": "10301232",
+        "courseName": "การพัฒนาระบบฝั่งเซิร์ฟเวอร์",
+        "credit": 3,
+        "group": "1"
+      }
+    ],
+    "timetable": {
+      "year": 2568,
+      "term": "2",
+      "classes": [
+        {
+          "courseId": "10301224",
+          "courseName": "ฐานข้อมูลแบบไม่เชิงโครงสร้าง",
+          "day": "Mon",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "type": "Lab",
+          "room": "คอม3-4",
+          "building": "105"
+        },
+        {
+          "courseId": "10301224",
+          "courseName": "ฐานข้อมูลแบบไม่เชิงโครงสร้าง",
+          "day": "Tue",
+          "startTime": "13:00",
+          "endTime": "16:00",
+          "type": "Lecture",
+          "room": "3203",
+          "building": "141"
+        },
+        {
+          "courseId": "10301232",
+          "courseName": "การพัฒนาระบบฝั่งเซิร์ฟเวอร์",
+          "day": "Thu",
+          "startTime": "13:00",
+          "endTime": "15:00",
+          "type": "Lab",
+          "room": "คอม3-4",
+          "building": "105"
+        },
+        {
+          "courseId": "10301232",
+          "courseName": "การพัฒนาระบบฝั่งเซิร์ฟเวอร์",
+          "day": "Fri",
+          "startTime": "10:00",
+          "endTime": "12:00",
+          "type": "Lecture",
+          "room": "3203",
+          "building": "141"
+        }
+      ]
+    }
+  },
+
+  {
+    "_id": "T002",
+    "userId": "T002",
+    "role": "teacher",
+    "name": "อาจารย์วิชัย",
+    "faculty": "วิทยาศาสตร์",
+    "department": "เทคโนโลยีสารสนเทศ",
+    "teaching": [],
+    "timetable": null
+  }
+]
+
+
